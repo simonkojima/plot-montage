@@ -147,7 +147,7 @@ if __name__ == "__main__":
     #font = ImageFont.truetype("Arial.ttf", 115)
     font = ImageFont.truetype("Arial.ttf", args.fontsize)
 
-    for m in range(0, 64):
+    for m in range(0, len(theta)):
         x = math.sin(math.radians(theta[m])) * rads[m] * coff
         y = -1 * math.cos(math.radians(theta[m])) * rads[m] * coff
         #draw.ellipse(cvt.zeroing(circle(x = x, y = y, radius = 150)), fill=(255, 0, 0), outline=(255, 255, 255))
